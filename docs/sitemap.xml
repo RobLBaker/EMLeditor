@@ -9,9 +9,9 @@
 <url><loc>https://doi-nps.github.io/EMLeditor/authors.html</loc></url>
 <url><loc>https://doi-nps.github.io/EMLeditor/CONTRIBUTING.html</loc></url>
 <url><loc>https://doi-nps.github.io/EMLeditor/index.html</loc></url>
-<url><loc>https://doi-nps.github.io/EMLeditor/LICENSE-text.html</loc></url>
 <url><loc>https://doi-nps.github.io/EMLeditor/LICENSE.html</loc></url>
 <url><loc>https://doi-nps.github.io/EMLeditor/news/index.html</loc></url>
+<url><loc>https://doi-nps.github.io/EMLeditor/reference/dot-upload_package_files.html</loc></url>
 <url><loc>https://doi-nps.github.io/EMLeditor/reference/EMLeditor-package.html</loc></url>
 <url><loc>https://doi-nps.github.io/EMLeditor/reference/get_abstract.html</loc></url>
 <url><loc>https://doi-nps.github.io/EMLeditor/reference/get_additional_info.html</loc></url>
@@ -36,6 +36,7 @@
 <url><loc>https://doi-nps.github.io/EMLeditor/reference/get_producing_units.html</loc></url>
 <url><loc>https://doi-nps.github.io/EMLeditor/reference/get_publisher.html</loc></url>
 <url><loc>https://doi-nps.github.io/EMLeditor/reference/get_title.html</loc></url>
+<url><loc>https://doi-nps.github.io/EMLeditor/reference/grapes-or-or-grapes.html</loc></url>
 <url><loc>https://doi-nps.github.io/EMLeditor/reference/index.html</loc></url>
 <url><loc>https://doi-nps.github.io/EMLeditor/reference/remove_datastore_files.html</loc></url>
 <url><loc>https://doi-nps.github.io/EMLeditor/reference/set_abstract.html</loc></url>
