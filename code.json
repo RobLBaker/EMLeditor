@@ -19,7 +19,7 @@
     "disclaimerURL": "hhtps://github.com/DOI-NPS/EMLeditor/blob/main/LICENSE",
     "repositoryURL": "https://github.com/DOI-NPS/EMLeditor",
     "vcs": "git",
-    "laborHours": 1,
+    "laborHours": 500,
     "tags": [
       "NRSS",
       "IMD",
@@ -41,7 +41,7 @@
       "email": "robert_baker@nps.gov"
     },
     "date": {
-      "metadataLastUpdated": "2026-04-22"
+      "metadataLastUpdated": "2026-12-29"
     }
   }
 ]
